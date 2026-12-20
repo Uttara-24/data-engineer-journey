@@ -68,3 +68,4 @@ from
 select 
 	concat_ws(' ', id, name, email)
 from customers;
+
